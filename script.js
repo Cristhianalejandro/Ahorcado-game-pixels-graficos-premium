@@ -86,6 +86,8 @@ const selectRandomWord = () => {
     selectedWord = word.split('');
 };
 
+alert("LO HICE YO ESMEEEEEE")
+
 const drawHangMan = () => {
     ctx.canvas.width  = 120;
     ctx.canvas.height = 160;
